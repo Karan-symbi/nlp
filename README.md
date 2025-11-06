@@ -223,4 +223,4 @@ curl -X POST "http://localhost:8000/search" -H "Content-Type: application/json" 
 
 ## 📄 License
 
-This project is for educational and research purposes.
+This project is for educational and research purposes."# nlp" 
